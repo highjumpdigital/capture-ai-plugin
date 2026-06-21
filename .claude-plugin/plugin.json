@@ -1,0 +1,11 @@
+{
+  "name": "capture-ai",
+  "description": "Configure Capture AI chatbots through natural language. Sign in with your dashboard credentials on first use; the agent then operates only on companies you have access to. Onboard new clients by scraping their website + Google Business listing for testimonials, photos, products, brand colour, and logo. Manage intents, forms, services, products, knowledge base, widget settings, notification contacts, and team members across every company you administer — no clicking through dashboard forms.",
+  "version": "0.13.0",
+  "author": {
+    "name": "High Jump Digital"
+  },
+  "homepage": "https://cptr.ai",
+  "repository": "https://github.com/highjumpdigital/capture-ai-plugin",
+  "license": "MIT"
+}

@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "capture-ai": {
+      "type": "http",
+      "url": "https://capture-ai-production-9d57.up.railway.app/mcp"
+    }
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-plugin-marketplace.json",
+  "name": "capture-ai",
+  "description": "Official Capture AI plugin marketplace — install and auto-update the Capture AI chatbot management plugin for Claude Code.",
+  "owner": {
+    "name": "High Jump Digital",
+    "email": "support@cptr.ai"
+  },
+  "plugins": [
+    {
+      "name": "capture-ai",
+      "displayName": "Capture AI",
+      "description": "Configure Capture AI chatbots through natural language. Sign in with your dashboard credentials; the agent operates only on companies you have access to. Onboard clients, manage intents, forms, services, products, knowledge base, widget settings, notification contacts, and team members — no clicking through dashboard forms.",
+      "source": {
+        "source": "github",
+        "repo": "highjumpdigital/capture-ai-plugin"
+      },
+      "author": {
+        "name": "High Jump Digital",
+        "email": "support@cptr.ai"
+      },
+      "homepage": "https://cptr.ai",
+      "repository": "https://github.com/highjumpdigital/capture-ai-plugin",
+      "license": "MIT",
+      "keywords": ["chatbot", "capture-ai", "ai", "customer-engagement", "lead-capture"],
+      "category": "productivity"
+    }
+  ]
+}
